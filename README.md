@@ -3,7 +3,7 @@
 **I build and sell AI products.** I created Onzaris and Vocalype and contributed fixes to Windmill and Skybridge.
 
 Montréal · French & English · Founder of Onzaris  
-[Portfolio](https://www.akremziani.com) · [LinkedIn](https://www.linkedin.com/in/akrem-ziani-678093408) · [Email me](mailto:akrem@akremziani.com) · [Watch the 88-second Onzaris demo](https://youtu.be/bJ2LqVTr1_I)
+[Portfolio](https://www.akremziani.com) · [LinkedIn](https://www.linkedin.com/in/akrem-ziani-678093408) · [Email me](mailto:akrem@akremziani.com)
 
 ## Merged open-source fixes
 
